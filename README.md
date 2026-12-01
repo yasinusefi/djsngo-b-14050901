@@ -13,3 +13,10 @@ source .venv/Scripts/activate
 ```bash
 git init
 ```
+
+- Commit Changes
+
+```bash
+git add .
+git commit -m "Message ..."
+```
