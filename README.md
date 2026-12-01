@@ -6,6 +6,13 @@
 source .venv/Scripts/activate
 ```
 
+## Rnuserver
+
+```bash
+source .venv/Scripts/activate
+```
+
+
 ## Git
 
 - initial project
