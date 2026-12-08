@@ -9,7 +9,15 @@ source .venv/Scripts/activate
 ## Rnuserver
 
 ```bash
-source .venv/Scripts/activate
+python manager.py runserve
+
+```
+
+## Database
+
+```bash
+python manager.py makemigrations
+python manager.py migrate
 ```
 
 
