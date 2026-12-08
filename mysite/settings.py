@@ -40,6 +40,8 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    #my app ======================
+    "blog.apps.BlogConfig"
 ]
 
 MIDDLEWARE = [
