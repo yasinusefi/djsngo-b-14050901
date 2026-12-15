@@ -10,7 +10,6 @@ source .venv/Scripts/activate
 
 ```bash
 python manage.py runserver
-
 ```
 
 ## Database
@@ -20,7 +19,12 @@ python manage.py makemigrations
 python manage.py migrate
 ```
 
+## shell python
 
+```bash
+python manage.py shell
+```
+ 
 ## Git
 
 - initial project
